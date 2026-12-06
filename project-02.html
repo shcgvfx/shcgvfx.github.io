@@ -33,6 +33,12 @@
       .timeline-item { min-width:0; border:1px solid var(--line); background:var(--panel); overflow:hidden; }
       .step-heading { min-height:68px; display:flex; align-items:center; padding:14px 16px; color:var(--lime); border-bottom:1px solid var(--line); font-size:10px; line-height:1.6; }
       .step-image { display:block; width:100%; height:260px; object-fit:contain; background:#191b16; }
+      .step-images { display:grid; grid-template-columns:1fr 1fr; cursor:pointer; list-style:none; }
+      .step-images::-webkit-details-marker { display:none; }
+      .step-images .step-image { height:260px; }
+      .step-details { padding:0 16px 18px; }
+      .step-details .intro-copy { margin-top:16px; font-size:13px; }
+      .step-details a { color:var(--lime); }
       footer { min-height:70px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; }
       @media (max-width:900px) { .timeline-list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
       @media (max-width:700px) { .shell { width:calc(100% - 40px); } .topbar { height:70px; } .intro { padding:70px 0 58px; } .timeline { padding:40px 0 72px; } .timeline-list { grid-template-columns:1fr; gap:16px; } .step-heading { min-height:unset; padding:17px; } .step-image { height:240px; } }
@@ -51,7 +57,7 @@
           <p class="intro-copy">Workflows using UniRig for skinning and skeleton placement.</p>
         </section>
         <section class="timeline" aria-labelledby="timeline-title">
-          <div class="timeline-head"><h2 id="timeline-title">Progress timeline</h2><span class="meta">3 steps</span></div>
+          <div class="timeline-head"><h2 id="timeline-title">Progress timeline</h2><span class="meta">2 steps</span></div>
           <ol class="timeline-list">
             <li class="timeline-item">
               <h3 class="step-heading">STEP 01: UniRig Skinning and Skeleton Placement - 2026-12-05</h3>
@@ -59,15 +65,18 @@
             </li>
             <li class="timeline-item">
               <h3 class="step-heading">STEP 02: 3D Character Model - 2026-12-06</h3>
-              <img class="step-image" src="assets/project-02/step02-3d-character-model-2026-12-06.png" alt="Full-body view of a stylized character wearing goggles" />
-            </li>
-            <li class="timeline-item">
-              <h3 class="step-heading">STEP 03: Face Crop Reference - 2026-12-06</h3>
-              <img class="step-image" src="assets/project-02/step03-face-crop-reference-2026-12-06.png" alt="Close-up of the character's face and goggles" />
+              <details>
+                <summary class="step-images" aria-label="Show 3D character model workflow description">
+                  <img class="step-image" src="assets/project-02/step02-3d-character-model-2026-12-06.png" alt="Full-body view of a stylized character wearing goggles" />
+                  <img class="step-image" src="assets/project-02/step03-face-crop-reference-2026-12-06.png" alt="Close-up of the character's face and goggles" />
+                </summary>
+                <div class="step-details">
+                  <p class="intro-copy">I used ComfyUI and <a href="https://github.com/pixelartistry/PixelArtistry-Direct3D-V3">PixelArtistry Direct3D V3</a> to generate a 3D model from a reference image. The original GitHub environment was designed for NVIDIA hardware, while my system uses an AMD Radeon RX 9060 XT with 16 GB of VRAM and 32 GB of system RAM.</p>
+                  <p class="intro-copy">The initial result struggled to preserve the details and shape of the character's hair and face. I addressed this by adding a cropped face image as an additional reference in the workflow.</p>
+                </div>
+              </details>
             </li>
           </ol>
-          <p class="intro-copy">I used ComfyUI and <a href="https://github.com/pixelartistry/PixelArtistry-Direct3D-V3" style="color:var(--lime)">PixelArtistry Direct3D V3</a> to generate a 3D model from a reference image. The original GitHub environment was designed for NVIDIA hardware, while my system uses an AMD Radeon RX 9060 XT with 16 GB of VRAM and 32 GB of system RAM.</p>
-          <p class="intro-copy">The initial result struggled to preserve the details and shape of the character's hair and face. I addressed this by adding a cropped face image as an additional reference in the workflow.</p>
         </section>
       </main>
       <footer><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SHVFX</span></a><span class="meta">MAYA · RIGGING</span></footer>
