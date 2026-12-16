@@ -33,6 +33,7 @@
       .timeline-item { min-width:0; border:1px solid var(--line); background:var(--panel); overflow:hidden; }
       .step-heading { min-height:68px; display:flex; align-items:center; padding:14px 16px; color:var(--lime); border-bottom:1px solid var(--line); font-size:10px; line-height:1.6; }
       .step-image { display:block; width:100%; height:260px; object-fit:contain; background:#191b16; }
+      .step-video { display:block; width:100%; aspect-ratio:9/16; border:0; background:#191b16; }
       footer { min-height:70px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; }
       @media (max-width:900px) { .timeline-list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
       @media (max-width:700px) { .shell { width:calc(100% - 40px); } .topbar { height:70px; } .intro { padding:70px 0 58px; } .timeline { padding:40px 0 72px; } .timeline-list { grid-template-columns:1fr; gap:16px; } .step-heading { min-height:unset; padding:17px; } .step-image { height:240px; } }
@@ -51,7 +52,7 @@
           <p class="intro-copy">Character rigging progress in Maya.</p>
         </section>
         <section class="timeline" aria-labelledby="timeline-title">
-          <div class="timeline-head"><h2 id="timeline-title">Progress timeline</h2><span class="meta">6 steps</span></div>
+          <div class="timeline-head"><h2 id="timeline-title">Progress timeline</h2><span class="meta">7 steps</span></div>
           <!-- Add each attached image as a timeline item, oldest first. Caption format: STEP 01: Title - YYYY-MM-DD. Store images in assets/project-01/. -->
           <ol class="timeline-list">
             <li class="timeline-item">
@@ -77,6 +78,10 @@
             <li class="timeline-item">
               <h3 class="step-heading">STEP 10: Toe Up - 2026-11-29</h3>
               <img class="step-image" src="assets/project-01/step10-toe-up-2026-11-29.png" alt="Maya viewport showing a foot rig with joints and controls" />
+            </li>
+                      <li class="timeline-item">
+              <h3 class="step-heading">STEP 11: YouTube Video - 2026-12-16</h3>
+              <iframe class="step-video" src="https://www.youtube.com/embed/UuPhDTtyMmA" title="ailen project YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </li>
           </ol>
         </section>
