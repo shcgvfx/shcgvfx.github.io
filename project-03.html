@@ -24,6 +24,9 @@
       .eyebrow { color:var(--lime); margin:0 0 22px; }
       h1 { margin:0; font-size:clamp(48px,8vw,100px); letter-spacing:-.085em; line-height:.9; font-weight:600; }
       .intro-copy { color:var(--muted); margin:24px 0 0; font-size:15px; line-height:1.7; }
+      .scripts { padding-top:40px; }
+      .scripts ul { padding-left:1.25em; margin:12px 0 0; font-size:15px; line-height:1.9; }
+      .scripts a { color:inherit; text-decoration:underline; text-underline-offset:3px; }
       .timeline { padding:54px 0 100px; }
       .timeline-head { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:25px; }
       .timeline-head h2 { margin:0; font-size:13px; font-weight:500; letter-spacing:.13em; text-transform:uppercase; }
@@ -48,6 +51,16 @@
           <p class="eyebrow">Project / 03</p>
           <h1 id="project-title">Rig Script Tools</h1>
           <p class="intro-copy">The Maya checker compares each skeleton joint with its IK and FK counterparts. It flags differences in world-space position and orientation that exceed the selected tolerances.</p>
+        </section>
+        <section class="scripts" aria-labelledby="scripts-title">
+          <div class="timeline-head"><h2 id="scripts-title">Script List</h2></div>
+          <p class="eyebrow">Done</p>
+          <ul>
+            <li>Multi-Select Pair Parent Constraint</li>
+            <li>Cycle Checker</li>
+            <li><a href="https://github.com/shcgvfx/curveRecreator-maya2027">Curve Reshape</a> (Shape, Color, Size)</li>
+            <li>Node Editor and Viewport Screen MCP</li>
+          </ul>
         </section>
         <section class="timeline" aria-labelledby="timeline-title">
           <div class="timeline-head"><h2 id="timeline-title">Progress timeline</h2><span class="meta">1 step</span></div>
