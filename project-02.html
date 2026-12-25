@@ -43,6 +43,7 @@
       @media (max-width:900px) { .timeline-list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
       @media (max-width:700px) { .shell { width:calc(100% - 40px); } .topbar { height:70px; } .intro { padding:70px 0 58px; } .timeline { padding:40px 0 72px; } .timeline-list { grid-template-columns:1fr; gap:16px; } .step-heading { min-height:unset; padding:17px; } .step-image { height:240px; } }
     </style>
+  <style>.workflow-links { margin: 0 0 1rem; } .workflow-links a { text-decoration: underline; text-underline-offset: 0.2em; }</style>
   </head>
   <body>
     <div class="shell">
@@ -61,10 +62,12 @@
           <ol class="timeline-list">
             <li class="timeline-item">
               <h3 class="step-heading">STEP 01: UniRig Skinning and Skeleton Placement - 2026-12-05</h3>
+              <p class="intro-copy workflow-links"><a href="https://github.com/shcgvfx/comfyui-workflows/blob/main/3d/rigging/UniRig_GLB_preserve_skin_rigging.json">UniRig skin rigging (JSON)</a> &middot; <a href="https://github.com/shcgvfx/comfyui-workflows/blob/main/3d/rigging/UniRig_skeleton_only_preview.json">UniRig skeleton only (JSON)</a></p>
               <img class="step-image" src="assets/project-02/step01-unirig-skinning-and-skeleton-2026-12-05.png" alt="Rigging viewport showing a mesh with skin weights and skeleton joints" />
             </li>
             <li class="timeline-item">
               <h3 class="step-heading">STEP 02: 3D Character Model - 2026-12-06</h3>
+              <p class="intro-copy workflow-links"><a href="https://github.com/shcgvfx/comfyui-workflows/blob/main/3d/mesh/FaceCropped_Direct3D_with_Ultratex_MultiView.json">Direct3D-V3 + UltraTex MultiView (JSON)</a></p>
               <details>
                 <summary class="step-images" aria-label="Show 3D character model workflow description">
                   <img class="step-image" src="assets/project-02/step02-3d-character-model-2026-12-06.png" alt="Full-body view of a stylized character wearing goggles" />
